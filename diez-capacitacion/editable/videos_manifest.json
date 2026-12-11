@@ -1,0 +1,332 @@
+[
+  {
+    "module": "M01",
+    "duration": 155.874,
+    "segments": [
+      {
+        "scene": 1,
+        "start": 0,
+        "duration": 25.314,
+        "voice": "n"
+      },
+      {
+        "scene": 2,
+        "start": 25.314,
+        "duration": 17.826,
+        "voice": "a"
+      },
+      {
+        "scene": 3,
+        "start": 43.14,
+        "duration": 10.218,
+        "voice": "c"
+      },
+      {
+        "scene": 4,
+        "start": 53.358000000000004,
+        "duration": 18.114,
+        "voice": "a"
+      },
+      {
+        "scene": 5,
+        "start": 71.47200000000001,
+        "duration": 22.938,
+        "voice": "n"
+      },
+      {
+        "scene": 6,
+        "start": 94.41000000000001,
+        "duration": 20.442,
+        "voice": "n"
+      },
+      {
+        "scene": 7,
+        "start": 114.852,
+        "duration": 16.602,
+        "voice": "a"
+      },
+      {
+        "scene": 8,
+        "start": 131.454,
+        "duration": 24.354,
+        "voice": "n"
+      }
+    ],
+    "bytes": 3310043
+  },
+  {
+    "module": "M02",
+    "duration": 130.187032,
+    "segments": [
+      {
+        "scene": 1,
+        "start": 0,
+        "duration": 22.554,
+        "voice": "n"
+      },
+      {
+        "scene": 2,
+        "start": 22.554,
+        "duration": 8.394,
+        "voice": "c"
+      },
+      {
+        "scene": 3,
+        "start": 30.948,
+        "duration": 5.898000000000001,
+        "voice": "a"
+      },
+      {
+        "scene": 4,
+        "start": 36.846000000000004,
+        "duration": 12.834,
+        "voice": "c"
+      },
+      {
+        "scene": 5,
+        "start": 49.68000000000001,
+        "duration": 17.898,
+        "voice": "a"
+      },
+      {
+        "scene": 6,
+        "start": 67.578,
+        "duration": 22.529999999999998,
+        "voice": "n"
+      },
+      {
+        "scene": 7,
+        "start": 90.108,
+        "duration": 15.113999999999999,
+        "voice": "a"
+      },
+      {
+        "scene": 8,
+        "start": 105.22200000000001,
+        "duration": 24.93,
+        "voice": "n"
+      }
+    ],
+    "bytes": 2783839
+  },
+  {
+    "module": "M03",
+    "duration": 140.817032,
+    "segments": [
+      {
+        "scene": 1,
+        "start": 0,
+        "duration": 23.945999999999998,
+        "voice": "n"
+      },
+      {
+        "scene": 2,
+        "start": 23.945999999999998,
+        "duration": 8.394,
+        "voice": "c"
+      },
+      {
+        "scene": 3,
+        "start": 32.339999999999996,
+        "duration": 16.866,
+        "voice": "a"
+      },
+      {
+        "scene": 4,
+        "start": 49.205999999999996,
+        "duration": 19.817999999999998,
+        "voice": "n"
+      },
+      {
+        "scene": 5,
+        "start": 69.024,
+        "duration": 18.426,
+        "voice": "a"
+      },
+      {
+        "scene": 6,
+        "start": 87.45,
+        "duration": 6.738,
+        "voice": "c"
+      },
+      {
+        "scene": 7,
+        "start": 94.188,
+        "duration": 19.554,
+        "voice": "a"
+      },
+      {
+        "scene": 8,
+        "start": 113.742,
+        "duration": 26.994,
+        "voice": "n"
+      }
+    ],
+    "bytes": 2968188
+  },
+  {
+    "module": "M04",
+    "duration": 132.531016,
+    "segments": [
+      {
+        "scene": 1,
+        "start": 0,
+        "duration": 21.041999999999998,
+        "voice": "n"
+      },
+      {
+        "scene": 2,
+        "start": 21.041999999999998,
+        "duration": 14.346,
+        "voice": "a"
+      },
+      {
+        "scene": 3,
+        "start": 35.388,
+        "duration": 5.49,
+        "voice": "c"
+      },
+      {
+        "scene": 4,
+        "start": 40.878,
+        "duration": 15.186,
+        "voice": "a"
+      },
+      {
+        "scene": 5,
+        "start": 56.064,
+        "duration": 8.994,
+        "voice": "c"
+      },
+      {
+        "scene": 6,
+        "start": 65.05799999999999,
+        "duration": 17.418,
+        "voice": "a"
+      },
+      {
+        "scene": 7,
+        "start": 82.476,
+        "duration": 22.746,
+        "voice": "n"
+      },
+      {
+        "scene": 8,
+        "start": 105.222,
+        "duration": 27.258,
+        "voice": "n"
+      }
+    ],
+    "bytes": 2854538
+  },
+  {
+    "module": "M05",
+    "duration": 146.077032,
+    "segments": [
+      {
+        "scene": 1,
+        "start": 0,
+        "duration": 21.666,
+        "voice": "n"
+      },
+      {
+        "scene": 2,
+        "start": 21.666,
+        "duration": 10.338,
+        "voice": "c"
+      },
+      {
+        "scene": 3,
+        "start": 32.004,
+        "duration": 16.314,
+        "voice": "a"
+      },
+      {
+        "scene": 4,
+        "start": 48.318,
+        "duration": 6.282,
+        "voice": "c"
+      },
+      {
+        "scene": 5,
+        "start": 54.599999999999994,
+        "duration": 19.746,
+        "voice": "a"
+      },
+      {
+        "scene": 6,
+        "start": 74.34599999999999,
+        "duration": 23.778,
+        "voice": "n"
+      },
+      {
+        "scene": 7,
+        "start": 98.124,
+        "duration": 23.298,
+        "voice": "n"
+      },
+      {
+        "scene": 8,
+        "start": 121.422,
+        "duration": 24.593999999999998,
+        "voice": "n"
+      }
+    ],
+    "bytes": 3160500
+  },
+  {
+    "module": "M06",
+    "duration": 173.73,
+    "segments": [
+      {
+        "scene": 1,
+        "start": 0,
+        "duration": 21.81,
+        "voice": "n"
+      },
+      {
+        "scene": 2,
+        "start": 21.81,
+        "duration": 21.57,
+        "voice": "n"
+      },
+      {
+        "scene": 3,
+        "start": 43.379999999999995,
+        "duration": 22.386,
+        "voice": "n"
+      },
+      {
+        "scene": 4,
+        "start": 65.76599999999999,
+        "duration": 14.537999999999998,
+        "voice": "a"
+      },
+      {
+        "scene": 5,
+        "start": 80.30399999999999,
+        "duration": 23.394,
+        "voice": "n"
+      },
+      {
+        "scene": 6,
+        "start": 103.69799999999998,
+        "duration": 22.77,
+        "voice": "n"
+      },
+      {
+        "scene": 7,
+        "start": 126.46799999999998,
+        "duration": 22.65,
+        "voice": "n"
+      },
+      {
+        "scene": 8,
+        "start": 149.11799999999997,
+        "duration": 24.57,
+        "voice": "n"
+      }
+    ],
+    "bytes": 3733083
+  }
+]

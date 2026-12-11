@@ -1,0 +1,170 @@
+[
+  {
+    "module": "M01",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "duration": "155.840000"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "duration": "155.874000"
+        }
+      ],
+      "format": {
+        "duration": "155.874000"
+      }
+    },
+    "volume": [
+      "[Parsed_volumedetect_0 @ 0x7f8a5c003140] mean_volume: -18.8 dB",
+      "[Parsed_volumedetect_0 @ 0x7f8a5c003140] max_volume: -1.5 dB"
+    ]
+  },
+  {
+    "module": "M02",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "duration": "130.166016"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "duration": "130.155000"
+        }
+      ],
+      "format": {
+        "duration": "130.187032"
+      }
+    },
+    "volume": [
+      "[Parsed_volumedetect_0 @ 0x7f8304003140] mean_volume: -18.9 dB",
+      "[Parsed_volumedetect_0 @ 0x7f8304003140] max_volume: -1.5 dB"
+    ]
+  },
+  {
+    "module": "M03",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "duration": "140.796016"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "duration": "140.774000"
+        }
+      ],
+      "format": {
+        "duration": "140.817032"
+      }
+    },
+    "volume": [
+      "[Parsed_volumedetect_0 @ 0x7efea8003140] mean_volume: -18.8 dB",
+      "[Parsed_volumedetect_0 @ 0x7efea8003140] max_volume: -1.5 dB"
+    ]
+  },
+  {
+    "module": "M04",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "duration": "132.510000"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "duration": "132.473000"
+        }
+      ],
+      "format": {
+        "duration": "132.531016"
+      }
+    },
+    "volume": [
+      "[Parsed_volumedetect_0 @ 0x7fc664003140] mean_volume: -18.9 dB",
+      "[Parsed_volumedetect_0 @ 0x7fc664003140] max_volume: -1.5 dB"
+    ]
+  },
+  {
+    "module": "M05",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "duration": "146.056016"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "duration": "146.004000"
+        }
+      ],
+      "format": {
+        "duration": "146.077032"
+      }
+    },
+    "volume": [
+      "[Parsed_volumedetect_0 @ 0x7f17cc003140] mean_volume: -19.1 dB",
+      "[Parsed_volumedetect_0 @ 0x7f17cc003140] max_volume: -1.4 dB"
+    ]
+  },
+  {
+    "module": "M06",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "duration": "173.697969"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "duration": "173.730000"
+        }
+      ],
+      "format": {
+        "duration": "173.730000"
+      }
+    },
+    "volume": [
+      "[Parsed_volumedetect_0 @ 0x7f7e54003140] mean_volume: -19.0 dB",
+      "[Parsed_volumedetect_0 @ 0x7f7e54003140] max_volume: -1.4 dB"
+    ]
+  }
+]

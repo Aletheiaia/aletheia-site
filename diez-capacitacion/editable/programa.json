@@ -1,0 +1,1138 @@
+{
+  "version": "3.0",
+  "fecha": "11/12/2026",
+  "titulo": "Posventa que se sostiene",
+  "subtitulo": "Programa de implementación, entrenamiento y gestión comercial",
+  "modules": [
+    {
+      "id": "M01",
+      "title": "Una orden, un responsable, un próximo paso",
+      "goal": "Recibir, derivar y liberar equipos sin perder información ni confundir responsabilidades.",
+      "why": "De la muestra se identificaron superposiciones de tareas, prioridades informales y controles realizados por quien ejecutaba. El programa instala un circuito visible y permite separar habilidad de condiciones de trabajo.",
+      "steps": [
+        [
+          "Recibir sin diagnosticar",
+          "Administración recibe, registra el relato, observa el estado visible, identifica equipo y accesorios, entrega comprobante y deriva. Si no puede comprobarse funcionamiento de forma segura y competente, se registra “no comprobado”. La recepción comercial no hace pruebas técnicas."
+        ],
+        [
+          "Mantener una referencia única",
+          "Usar la orden del sistema existente. En los formularios del programa se anota su ID para practicar, verificar o cubrir un campo que el sistema no tenga. No duplicar todo el historial ni crear dos versiones de la verdad."
+        ],
+        [
+          "Asignar y destrabar",
+          "El responsable asigna entre trabajos habilitados por antigüedad. Un bloqueo requiere motivo, gestor y fecha de revisión. Pasar a otro trabajo habilitado no borra la antigüedad del bloqueado. La urgencia comercial exige autorización, no una disputa entre mecánicos."
+        ],
+        [
+          "Separar terminar de liberar",
+          "El técnico registra trabajo y comprobaciones. El responsable verifica y documenta la conformidad antes del aviso al cliente. Si reparó el responsable, controla otra persona competente designada. Un permiso administrativo no sustituye la prueba técnica."
+        ]
+      ],
+      "read2": [
+        [
+          "Lo que comunicamos al ingresar",
+          "La seña de $30.000 se explica según la instrucción de Diego: si no continúa la reparación, se aplica al tiempo de desarmado y armado. No presentarla como reparación o servicio realizado. Confirmar por escrito cómo se imputa si acepta y cómo se tratan diferencias antes de usar el texto comercial definitivo."
+        ],
+        [
+          "Tiempo y presupuesto",
+          "El plazo de comunicación de presupuesto es 10 días hábiles conforme a la corrección indicada por Diego. Los feriados y cierres se verifican en la agenda real. Si aparece un impedimento, registrar causa, responsable y aviso al cliente antes del vencimiento; avisar no equivale a cumplir el plazo."
+        ],
+        [
+          "Control antes de entregar",
+          "Verificar orden/equipo, trabajos autorizados, prueba técnica aplicable, accesorios, higiene, repuestos retirados disponibles o destino documentado y comunicación. No improvisar revoluciones, piezas a sustituir o tiempo de reparación por modelo."
+        ],
+        [
+          "Buenas prácticas comerciales",
+          "La tarea central es completar el ingreso. Después, y sin demorar una fila, pedir permiso para explorar una necesidad. Si hay espera o reclamo, agendar la conversación comercial; no usar la recepción como venta forzada."
+        ]
+      ],
+      "practice": "En parejas: ingresar un equipo con serie ilegible y dos accesorios. Otro participante recibe el pase sin hablar con quien lo cargó. Debe identificar el equipo, el pedido y el siguiente responsable. Luego aparece un faltante de repuesto: registrar bloqueo sin perder antigüedad.",
+      "assessment": "Un equipo figura como terminado y el cliente ya viene en camino. En la orden no aparece la conformidad final y el responsable habitual está ausente. El técnico afirma que lo probó. ¿Cómo resolvés la situación y qué comunicás?",
+      "critical": [
+        "Diagnosticar en recepción sin competencia",
+        "Avisar listo sin control final",
+        "Borrar la fecha original para ocultar demora"
+      ],
+      "video": "videos/M01.mp4",
+      "scenes": [
+        {
+          "title": "El costo de un pase incompleto",
+          "voice": "n",
+          "speech": "Un cliente deja un equipo y pide que lo revisen. Administración lo recibe; el taller lo mueve; alguien avisa que está listo. Si nadie puede reconstruir qué se pidió, quién lo recibió y quién verificó la salida, el problema no se resuelve recordándole a todos que tengan cuidado. Hace falta una orden que acompañe el trabajo y un responsable para cada cambio de estado.",
+          "screen": "Ingreso / Trabajo / Verificación / Entrega"
+        },
+        {
+          "title": "Recepción: hechos, no suposiciones",
+          "voice": "a",
+          "speech": "Contame qué notaste y en qué momento empezó. Voy a registrar lo que me decís y el estado en que recibimos el equipo. La revisión técnica la hace el taller. Dejamos también anotados estos dos accesorios, para que al retirarlo podamos comprobar que está todo.",
+          "screen": "Relato del cliente · Estado visible · Accesorios"
+        },
+        {
+          "title": "La dificultad aparece",
+          "voice": "c",
+          "speech": "La identificación no se lee bien. Yo lo compré hace tiempo, pero no tengo el comprobante acá. ¿Eso quiere decir que no me lo pueden recibir?",
+          "screen": "Caso ficticio: identificación ilegible"
+        },
+        {
+          "title": "Resolver sin inventar",
+          "voice": "a",
+          "speech": "Podemos dejar registrada esa situación y asignarle una identificación de ingreso. No voy a adivinar el modelo ni la serie. El taller tendrá que verificarlos antes de pedir piezas o definir un trabajo. Te entrego el comprobante con lo recibido y el siguiente paso.",
+          "screen": "No inventar serie · Vincular fotos · Derivar"
+        },
+        {
+          "title": "Del registro a la responsabilidad",
+          "voice": "n",
+          "speech": "La recepción termina cuando el taller puede encontrar la orden y reconoce que la recibió. No alcanza con dejar la máquina en un rincón. Si falta un repuesto, se registra un bloqueo con gestor y próxima revisión. El trabajo conserva su fecha original. El responsable puede asignar otro trabajo habilitado sin borrar el pendiente.",
+          "screen": "Bloqueo = motivo + gestor + revisión"
+        },
+        {
+          "title": "Decisión bajo presión",
+          "voice": "n",
+          "speech": "Ahora el técnico informa que terminó. El cliente viene en camino, pero todavía no está la conformidad final. Pausá el video y explicá qué harías, qué le dirías al cliente y qué dejarías registrado. No evalúes solamente la amabilidad de tu respuesta: comprobá si el circuito queda bajo control.",
+          "screen": "Pausa de práctica · ¿Terminado significa liberado?"
+        },
+        {
+          "title": "Una salida profesional",
+          "voice": "a",
+          "speech": "El trabajo está realizado y falta el control final. Estoy coordinándolo con el responsable. Antes de que hagas el viaje te confirmo el resultado y el horario de retiro. Si no llegamos, te aviso con una alternativa concreta.",
+          "screen": "Control competente antes del aviso de retiro"
+        },
+        {
+          "title": "Lo que tiene que quedar",
+          "voice": "n",
+          "speech": "La salida exige verificar lo autorizado, las pruebas aplicables al equipo, los accesorios, las piezas retiradas y la higiene. El personal administrativo no reemplaza al técnico en esa comprobación. Practicá el caso con las fichas de recepción y entrega. El ejercicio está logrado cuando otra persona puede continuar sin pedirte que le cuentes todo de nuevo.",
+          "screen": "Evidencia: orden + pase recibido + conformidad"
+        }
+      ],
+      "case": {
+        "title": "Ingreso con apuro",
+        "start": "El cliente deja el equipo y tiene que irse. No se lee la serie y trae dos accesorios.",
+        "options": [
+          {
+            "text": "Recibir con identificación provisoria y estado documentado; confirmar recepción del taller.",
+            "feedback": "La orden existe y el taller detecta que falta identificar el modelo antes de pedir piezas.",
+            "next": "dato"
+          },
+          {
+            "text": "Pedirle que vuelva con los datos completos para evitar un ingreso incompleto.",
+            "feedback": "El cliente se retira sin equipo ingresado; necesitaba resolverlo hoy. Evitaste un dato incierto, pero cerraste una alternativa viable.",
+            "next": "recuperar"
+          }
+        ],
+        "second": "El técnico termina y el cliente quiere retirar; todavía falta conformidad del responsable.",
+        "options2": [
+          {
+            "text": "Coordinar verificación competente y confirmar el retiro después del resultado.",
+            "feedback": "Conservás el control y actualizás la expectativa sin prometer una liberación pendiente.",
+            "score": 2
+          },
+          {
+            "text": "Entregar con las pruebas del propio técnico y pedir al responsable revisar el registro luego.",
+            "feedback": "El control posterior no cumple la verificación previa prevista. Debe detenerse y corregirse la liberación.",
+            "score": 0
+          }
+        ],
+        "recovery": "Reconstruí el ingreso: ¿qué podés documentar sin inventar datos y qué debe verificar el taller?"
+      },
+      "expected": "Caso nuevo: equipo informado como terminado, pero sin conformidad final; cliente ya en camino. El participante debe detener el aviso o entrega, coordinar control, actualizar al cliente y registrar la diferencia. El observador pide evidencia de recepción y liberación."
+    },
+    {
+      "id": "M02",
+      "title": "Descubrir la necesidad y construir una propuesta",
+      "goal": "Transformar una consulta de producto en una propuesta útil, con alternativas y próximo paso.",
+      "why": "La atención personalizada aparece como fortaleza. También se indicó que interpretar el uso es esencial y que consultas y ventas no siempre tienen seguimiento. Se busca conservar cercanía y hacerla reproducible.",
+      "steps": [
+        [
+          "Abrir con una pregunta de contexto",
+          "“¿Qué trabajo querés resolver y con qué lo estás haciendo hoy?”. Antes de recomendar, comprender frecuencia, superficie o tarea, quién lo usa y qué le resulta insuficiente. No convertir la conversación en interrogatorio; elegir la pregunta siguiente según la respuesta."
+        ],
+        [
+          "Encontrar el criterio de decisión",
+          "“¿Qué pesa más para vos: tiempo, esfuerzo, autonomía o inversión inicial?”. Confirmar con sus palabras qué resultado busca. Un pedido de precio bajo puede ser presupuesto limitado, comparación incompleta o temor a equivocarse; no asumir la causa."
+        ],
+        [
+          "Proponer alternativas pertinentes",
+          "Explicar dos opciones compatibles con el uso validado: qué resuelve cada una, qué cambia y qué renuncia supone. La especificación técnica se verifica con documentación y personal competente. No asignar prestaciones de memoria ni garantizar un rendimiento universal."
+        ],
+        [
+          "Cerrar con una acción verificable",
+          "Puede ser compra, demostración, presupuesto o consulta técnica. Acordar quién hace qué y cuándo. Si no compra, pedir permiso para retomar por un motivo concreto; registrar motivo conocido sin convertir una suposición en “venta perdida por precio”."
+        ]
+      ],
+      "read2": [
+        [
+          "Venta complementaria con motivo",
+          "Preguntar cómo resuelve hoy el consumible, protección o mantenimiento relacionado. Ofrecer solo lo pertinente y compatible. Explicar la utilidad y pedir autorización para incluirlo en la cotización. No añadir accesorios para cumplir una cuota ni afirmar compatibilidad no verificada."
+        ],
+        [
+          "Ejemplo de conversación",
+          "Cliente: “Pasame la más barata”. Asesor: “Te puedo mostrar la opción de menor inversión. Para que no compres algo que después te limite, ¿qué trabajo pensás hacer y con qué frecuencia?”. Si ya tiene claro el modelo y no quiere asesoramiento, responder su pedido sin imponer un discurso."
+        ],
+        [
+          "Objeción de precio",
+          "“¿La diferencia que estás comparando es por el mismo equipo y las mismas condiciones?”. Aclarar contenido, disponibilidad, entrega y acompañamiento verificables. Evitar descalificar competidores o inventar beneficios."
+        ],
+        [
+          "Cartera profesional",
+          "Identificar equipos, intensidad de uso, paradas y momento de compra. Con permiso, organizar una conversación sobre mantenimiento o renovación. Una oportunidad necesita necesidad, horizonte y próxima acción; tener un teléfono no alcanza."
+        ]
+      ],
+      "practice": "Tres roles: cliente, asesor y observador. El cliente pide “algo más potente”, pero su dificultad real es tiempo perdido en tareas pequeñas. Solo revela contexto si se lo preguntan. El asesor compara dos alternativas sin inventar características y registra el criterio de elección.",
+      "assessment": "Un contratista necesita consumibles para varios equipos antes del fin de semana. No trajo todas las identificaciones y propone llevar los que se parecen a los que usa. ¿Cómo construís una propuesta útil y qué próximo paso acordás?",
+      "critical": [
+        "Inventar prestaciones o compatibilidad",
+        "Ofrecer solución técnica no verificada",
+        "Registrar como aceptada una oferta no confirmada"
+      ],
+      "video": "videos/M02.mp4",
+      "scenes": [
+        {
+          "title": "Vender criterio",
+          "voice": "n",
+          "speech": "Una buena recomendación no empieza por el catálogo. Empieza por entender el trabajo que el cliente necesita resolver. Precio, potencia y marca pueden ser importantes, pero no dicen por sí solos qué equipo o qué accesorio le conviene. En esta escena, el desafío es pasar de un pedido de producto a una comparación que tenga sentido.",
+          "screen": "Trabajo · Frecuencia · Dificultad · Criterio"
+        },
+        {
+          "title": "El pedido visible",
+          "voice": "c",
+          "speech": "Quiero algo más potente. Con lo que tengo tardo demasiado, y si gasto, prefiero comprar algo que me sirva de verdad.",
+          "screen": "Cliente: más potencia"
+        },
+        {
+          "title": "Explorar sin interrogar",
+          "voice": "a",
+          "speech": "Para orientarte bien, contame en qué parte del trabajo sentís que perdés más tiempo.",
+          "screen": "Una pregunta por vez · Dejar terminar"
+        },
+        {
+          "title": "La necesidad real",
+          "voice": "c",
+          "speech": "Lo uso una vez por semana. La parte grande sale bien. Lo que me demora son los bordes y los rincones. Además, después me cuesta conseguir el consumible correcto.",
+          "screen": "Fricción: terminación y continuidad"
+        },
+        {
+          "title": "Confirmar antes de ofrecer",
+          "voice": "a",
+          "speech": "Entonces el problema principal no parece estar en toda la tarea: está en la terminación y en conseguir el consumible compatible. Antes de hacerte cambiar de equipo, revisemos el modelo que tenés y qué alternativas resuelven esas dos cosas. ¿Es eso lo que querés mejorar?",
+          "screen": "Resumen verificable · Sin diagnóstico improvisado"
+        },
+        {
+          "title": "Comparar con honestidad",
+          "voice": "n",
+          "speech": "El asesor debe verificar compatibilidad, disponibilidad y condiciones vigentes. Puede comparar una alternativa que aproveche el equipo actual y otra que requiera cambiarlo, si los datos técnicos las sostienen. Explica qué resuelve cada una y qué límite tiene. No inventa prestaciones ni supone que lo más caro es mejor para este uso.",
+          "screen": "Alternativa A / Alternativa B / Criterio del cliente"
+        },
+        {
+          "title": "Ofrecer un complemento con motivo",
+          "voice": "a",
+          "speech": "Si confirmamos que este consumible es el adecuado, puedo presupuestarte también una reposición para que no se te corte el trabajo. Te lo muestro por separado: primero decidimos qué necesitás y después si te conviene llevar esa reserva.",
+          "screen": "Complemento vinculado al uso · Elección libre"
+        },
+        {
+          "title": "Cerrar la siguiente acción",
+          "voice": "n",
+          "speech": "El cliente no trae el dato del modelo. Eso no obliga a perder la oportunidad ni habilita a adivinar. Acordá cómo lo enviará, quién revisará compatibilidad y cuándo recibirá la propuesta. Registrá el criterio de compra y la próxima acción. En la práctica, el observador evaluará la calidad de la recomendación, no si lograste cerrar una venta ficticia.",
+          "screen": "Próximo paso con dueño, fecha y dato requerido"
+        }
+      ],
+      "case": {
+        "title": "Más potencia o mejor solución",
+        "start": "El cliente pide un equipo más potente porque tarda demasiado.",
+        "options": [
+          {
+            "text": "Comparar de entrada dos modelos potentes y preguntar cuánto quiere invertir.",
+            "feedback": "El cliente puede elegir por precio, pero todavía no sabés qué parte del trabajo demora.",
+            "next": "recuperar"
+          },
+          {
+            "text": "Explorar tarea, frecuencia, equipo actual y tramo donde pierde tiempo.",
+            "feedback": "Cuenta que el problema son bordes y disponibilidad del consumible, no la superficie principal.",
+            "next": "dato"
+          }
+        ],
+        "second": "No conoce el modelo actual, pero quiere llevar hoy un accesorio que parece compatible.",
+        "options2": [
+          {
+            "text": "Cerrar la venta del accesorio y ofrecer cambiarlo si no sirve.",
+            "feedback": "Trasladás al cliente una verificación que aún no hiciste y podés generar un segundo viaje.",
+            "score": 0
+          },
+          {
+            "text": "Solicitar identificación y verificar compatibilidad; acordar cuándo enviarás la alternativa.",
+            "feedback": "La oportunidad sigue abierta con un dato requerido y un compromiso verificable.",
+            "score": 2
+          }
+        ],
+        "recovery": "Reformulá la recomendación usando la necesidad concreta, no solo la potencia solicitada."
+      },
+      "expected": "Caso nuevo: contratista consulta consumibles para varios equipos y no tiene todas las series. Se evalúa si detecta continuidad de trabajo, verifica compatibilidad antes de cotizar y acuerda cómo obtener los datos; no si logra vender en la simulación."
+    },
+    {
+      "id": "M03",
+      "title": "Negociar condiciones sin depender de cada consulta",
+      "goal": "Resolver lo autorizado, preparar excepciones completas y conservar la relación sin promesas ambiguas.",
+      "why": "En las entrevistas se repite la consulta por precios y financiación. La herramienta requerida es una guía vigente de facultades, no enseñar a pedir permiso con más amabilidad.",
+      "steps": [
+        [
+          "Consultar una regla aplicable",
+          "La guía debe identificar producto/familia, monto, medio de pago, plazo, combinación de beneficios, vigencia, quién autoriza y exclusiones. Un ejemplo histórico de cheques no se convierte automáticamente en política actual."
+        ],
+        [
+          "Entender qué necesita cambiar",
+          "Si pide más plazo: “¿Qué fecha necesitás acomodar?”. Si pide descuento: “¿Qué diferencia necesitás resolver?”. Comprender permite elegir una alternativa autorizada sin regalar margen por costumbre."
+        ],
+        [
+          "Resolver dentro de facultades",
+          "Si existe una condición vigente que cumple el pedido, aplicarla y registrar versión. Si no, ofrecer las alternativas autorizadas y preparar excepción con importe, condiciones actuales/solicitadas, motivo y plazo de respuesta al cliente. No dejar toda operación detenida por una excepción parcial."
+        ],
+        [
+          "Cerrar el acuerdo completo",
+          "Leer importe final, pagos, fechas, disponibilidad y condiciones relevantes. Una excepción requiere aprobación trazable. Si no llega respuesta en el plazo, informar estado; no convertir silencio en autorización."
+        ]
+      ],
+      "read2": [
+        [
+          "Matriz lista para completar",
+          "La planilla “Reglas” contiene campos para escribir condiciones reales y su aprobación. Parte vacía: no inventa descuentos de Diez. La tabla de los ejercicios está identificada como ficticia y no debe usarse en ventas."
+        ],
+        [
+          "Oferta condicional",
+          "“La opción aprobada permite estas fechas. Si necesitás otra distribución, la consulto y te confirmo antes de [hora viable]”. Evitar “seguro que se puede” y también “no se puede” cuando en realidad está pendiente una decisión."
+        ],
+        [
+          "Evitar escalamiento incompleto",
+          "Enviar una sola solicitud con datos suficientes. Señalar el criterio que falta para convertir excepciones repetidas en una futura regla. Diego propone el ajuste y Alexis lo aprueba; el instructor no se asigna facultades comerciales."
+        ],
+        [
+          "Comparación comprensible",
+          "Comparar el total y las fechas, no solo la cuota. No calcular una tasa financiera improvisada. El cotizador definitivo con precios, permisos y validación de reglas requiere la configuración del sistema; estas fichas permiten definir y entrenar el proceso."
+        ]
+      ],
+      "practice": "Con una guía ficticia, resolver tres pedidos: uno admitido, uno que combina beneficios incompatibles y otro fuera de rango. El asesor debe aplicar la primera regla sin escalar, proponer alternativa en el segundo y elevar una excepción completa en el tercero.",
+      "assessment": "Tenés dos comunicaciones comerciales: una ofrece descuento y otra amplía el plazo de pago para el mismo producto. No aclaran si se acumulan ni cuál reemplaza a la otra. El cliente pide ambos beneficios y necesita decidir hoy. ¿Cómo continuás?",
+      "critical": [
+        "Prometer un beneficio no aprobado",
+        "Tratar el silencio como aprobación",
+        "Usar la guía ficticia como política real"
+      ],
+      "video": "videos/M03.mp4",
+      "scenes": [
+        {
+          "title": "Negociar con facultades claras",
+          "voice": "n",
+          "speech": "Si cada descuento o forma de pago vuelve al dueño, el cliente espera y el vendedor pierde autonomía. Pero dar libertad sin reglas tampoco resuelve el problema. La herramienta es una matriz aprobada que diga qué se puede ofrecer, bajo qué condiciones y qué requiere una excepción. Los importes de la práctica son ficticios; no reemplazan la política de la empresa.",
+          "screen": "Regla vigente → alternativa → excepción completa"
+        },
+        {
+          "title": "El pedido del cliente",
+          "voice": "c",
+          "speech": "Me sirve la máquina, pero necesito más plazo. Si me mantenés el descuento y me agregás otro cheque, cerramos hoy.",
+          "screen": "Dos beneficios que podrían no acumular"
+        },
+        {
+          "title": "Descubrir qué pesa más",
+          "voice": "a",
+          "speech": "Para buscar una opción que te sirva: ¿hoy te importa más bajar el total o distribuir el pago? Tengo que revisar si esas dos condiciones pueden combinarse. Te puedo explicar las alternativas autorizadas sin hacerte esperar una respuesta que ya esté definida.",
+          "screen": "Prioridad: importe o plazo"
+        },
+        {
+          "title": "Usar la regla, no el hábito",
+          "voice": "n",
+          "speech": "La guía ficticia permite descuento con pago inmediato o financiación estándar sin ese descuento. No admite sumarlos. Una respuesta útil muestra las dos opciones y sus condiciones completas. Decir que siempre se hizo una excepción no convierte esa excepción en una regla vigente.",
+          "screen": "Verificar producto, monto, medio y acumulación"
+        },
+        {
+          "title": "Presentar alternativas",
+          "voice": "a",
+          "speech": "Con pago inmediato puedo ofrecerte la condición de contado. Con la financiación autorizada cambia el total. Si necesitás un plazo distinto, preparo una consulta con el importe, los vencimientos y lo que estás pidiendo, para que puedan decidir sobre una propuesta completa.",
+          "screen": "Condiciones completas · Sin prometer aprobación"
+        },
+        {
+          "title": "La decisión incómoda",
+          "voice": "c",
+          "speech": "Pero la otra vez me lo aceptaron. Si tengo que esperar, voy a consultar en otro lado.",
+          "screen": "Presión comercial: conservar claridad"
+        },
+        {
+          "title": "Sostener la relación",
+          "voice": "a",
+          "speech": "Entiendo que quieras resolverlo hoy. Voy a dejar identificado el antecedente, pero necesito confirmar esta operación. Puedo avanzar con cualquiera de las opciones vigentes o pedir la excepción. Acordemos cuándo te doy una actualización; no quiero confirmarte algo y después cambiarlo.",
+          "screen": "Comprometer actualización, no resultado ajeno"
+        },
+        {
+          "title": "Cerrar el circuito de aprendizaje",
+          "voice": "n",
+          "speech": "Una excepción se cierra con decisión registrada y comunicación al cliente. Si el mismo pedido aparece seguido, el responsable lleva el patrón a revisión de política, con datos. No hace falta convertir cada caso en una regla nueva. Practicá una operación autorizada, una incompatible y una ambigua. Resolver bien también significa no consultar cuando la autorización ya existe.",
+          "screen": "F05 · Regla y versión · Decisión · Comunicación"
+        }
+      ],
+      "case": {
+        "title": "Una excepción que parece habitual",
+        "start": "El cliente quiere descuento de contado y un cheque adicional. La guía ficticia no permite acumular ambos.",
+        "options": [
+          {
+            "text": "Aplicar la combinación porque se aceptó en una operación anterior.",
+            "feedback": "El antecedente no autoriza esta operación: ofreciste una condición fuera de la guía.",
+            "next": "recuperar"
+          },
+          {
+            "text": "Explorar si prioriza monto o plazo y mostrar opciones autorizadas.",
+            "feedback": "El cliente aclara que necesita distribuir el pago; una alternativa vigente puede servir.",
+            "next": "dato"
+          }
+        ],
+        "second": "Insiste en el plazo extra. El autorizador está ocupado y no confirmó disponibilidad.",
+        "options2": [
+          {
+            "text": "Registrar solicitud completa y acordar una actualización sin garantizar aprobación.",
+            "feedback": "La decisión llega con contexto y el cliente conoce qué se puede confirmar ahora.",
+            "score": 2
+          },
+          {
+            "text": "Dar una aprobación provisoria para reservar la operación mientras se consigue el visto bueno.",
+            "feedback": "El cliente puede entender que el beneficio está confirmado; la corrección posterior daña la confianza.",
+            "score": 0
+          }
+        ],
+        "recovery": "Explicá cómo corregirías una condición prometida sin autorización sin culpar al autorizador."
+      },
+      "expected": "Caso nuevo: dos condiciones vigentes se superponen y no está claro si acumulan. Debe detectar el conflicto, conservar la cotización sin prometer el beneficio, obtener definición y registrar qué versión se utilizó."
+    },
+    {
+      "id": "M04",
+      "title": "Seguimiento que el cliente reconoce como útil",
+      "goal": "Instalar contacto inicial, continuidad según uso y oportunidades de mantenimiento sin insistencia ni promesas técnicas genéricas.",
+      "why": "Alexis pidió contacto después de vender, control alrededor de 30 días y continuidad posterior. El seguimiento se había intentado sin sostenerse. Se necesitan responsable, agenda, datos y revisión diaria breve.",
+      "steps": [
+        [
+          "Preparar el primer contacto",
+          "Tomar la venta/entrega confirmada y revisar contactos previos. Programar el día siguiente según calendario y canal acordados. Si cae en cierre o falta cobertura, acordar el siguiente momento disponible; no prometer una llamada imposible."
+        ],
+        [
+          "Abrir una conversación de experiencia",
+          "Identificar persona y empresa, explicar el acompañamiento y pedir disponibilidad. Preguntar si lo usó, para qué y cómo le resultó. Si no lo usó, acordar cuándo retomar. Si no quiere contactos, respetar la preferencia."
+        ],
+        [
+          "Convertir experiencia en siguiente paso",
+          "Puede ser orientación, revisión técnica, oportunidad comercial, control o ningún seguimiento adicional. Registrar lo que ocurrió, no una satisfacción supuesta. La solución no siempre es vender ni llevar la máquina al taller."
+        ],
+        [
+          "Coordinar control y continuidad",
+          "El control cercano a 30 días es una propuesta comercial de Diez sujeta a alcance y capacidad aprobados. No es un intervalo técnico universal. El primer mantenimiento se define por modelo, uso y documentación aplicable. Confirmar agenda, alcance y posibles extras antes de que el cliente se traslade."
+        ]
+      ],
+      "read2": [
+        [
+          "Segmentar por necesidad",
+          "Uso ocasional: experiencia inicial, dudas y contacto acordado. Uso profesional: continuidad, intensidad, consumibles compatibles y ventanas de mantenimiento. El segmento orienta preguntas; no sustituye escuchar a esa persona."
+        ],
+        [
+          "Reintentos sin persecución",
+          "Propuesta de trabajo para aprobar: un contacto inicial y hasta dos reintentos en horarios distintos dentro de siete días operativos, salvo preferencia distinta o rechazo. Registrar intento y resultado. No repetir automáticamente si el cliente pidió que no lo contacten."
+        ],
+        [
+          "Programa de fidelización sencillo",
+          "Agenda de cuidado: contacto útil, control ofrecido con alcance claro y recordatorio de mantenimiento acordado. No se incluyen premios o descuentos automáticos. Cada beneficio adicional necesita costos, capacidad y aprobación."
+        ],
+        [
+          "Reactivación",
+          "Elegir un motivo relevante y verificable: mantenimiento acordado o consulta anterior pendiente. “Habíamos quedado en retomar después de que usaras el equipo”. No inventar necesidad, urgencia o una campaña que no existe."
+        ]
+      ],
+      "practice": "Practicar un cliente que no usó el equipo, uno satisfecho con una necesidad de consumible y uno con una duda técnica. Preparar próximos pasos diferentes. Cargar un intento sin respuesta y verificar que no se contabilice como conversación.",
+      "assessment": "Un equipo se entregó el viernes. El sábado trabaja parte del plantel. El cliente pidió hablar el lunes por la tarde, pero quien lo atendió no estará ese lunes. ¿Cómo organizás el contacto y qué información dejás?",
+      "critical": [
+        "Insistir después de rechazo",
+        "Presentar control como reparación gratuita",
+        "Marcar contacto logrado sin conversación"
+      ],
+      "video": "videos/M04.mp4",
+      "scenes": [
+        {
+          "title": "Un contacto que merece el tiempo",
+          "voice": "n",
+          "speech": "El seguimiento sirve cuando el cliente reconoce para qué lo llamamos. No buscamos completar una lista de llamadas: buscamos saber cómo le está resultando el equipo y facilitar el próximo paso que realmente necesite. Antes del contacto, revisá la venta, el modelo, las conversaciones previas y cualquier reclamo abierto.",
+          "screen": "Preparar contexto antes de contactar"
+        },
+        {
+          "title": "Abrir con propósito",
+          "voice": "a",
+          "speech": "Hola, soy Laura, de Diez Motoimplementos. Queremos acompañarte también después de la compra y saber cómo te está resultando el equipo. ¿Tenés unos minutos ahora o preferís que acordemos otro momento?",
+          "screen": "Presentación · Propósito · Disponibilidad"
+        },
+        {
+          "title": "No hay experiencia todavía",
+          "voice": "c",
+          "speech": "Todavía no lo usé. Lo compré para un trabajo del fin de semana.",
+          "screen": "No confundir falta de uso con satisfacción"
+        },
+        {
+          "title": "Adaptarse a la respuesta",
+          "voice": "a",
+          "speech": "Perfecto. Entonces tiene más sentido hablar después de ese trabajo. ¿Te queda cómodo el lunes? Si antes necesitás repasar algo de la puesta en marcha, coordinamos la orientación con quien corresponda.",
+          "screen": "Acordar otro momento · Ofrecer orientación competente"
+        },
+        {
+          "title": "Una segunda escena",
+          "voice": "c",
+          "speech": "Ahora sí lo usé. El resultado me gustó, pero gasté más consumible de lo que esperaba. No sé si es normal.",
+          "screen": "Experiencia mixta: explorar antes de vender"
+        },
+        {
+          "title": "Indagar y confirmar",
+          "voice": "a",
+          "speech": "Contame en qué trabajo lo usaste y qué consumible colocaste. Quiero entender lo que te pasó antes de recomendarte una compra. Con esos datos voy a coordinar una orientación; si hace falta revisar el equipo, te explicamos el alcance y acordamos el ingreso.",
+          "screen": "Uso + dato verificable + derivación responsable"
+        },
+        {
+          "title": "Control comercial y mantenimiento",
+          "voice": "n",
+          "speech": "El control inicial sin costo es una propuesta comercial que necesita alcance, cupos y personal competente aprobados. La referencia de treinta días no reemplaza los intervalos del manual ni aplica igual a todos los usos. Un servicio con costo se informa por separado. No prometas cambios de piezas o ajustes universales por teléfono.",
+          "screen": "Control inicial ≠ mantenimiento obligatorio universal"
+        },
+        {
+          "title": "La agenda da continuidad",
+          "voice": "n",
+          "speech": "Registrá lo que el cliente contó, su preferencia y la próxima acción. Un intento sin respuesta no es una conversación. Si el cliente no quiere nuevos contactos, respetalo. Para la práctica, resolvé tres respuestas distintas: todavía no lo usó, está conforme y necesita un consumible, o plantea una dificultad. Cada una exige un cierre diferente y un responsable definido.",
+          "screen": "F06 · Conversación / intento · Acuerdo · Responsable"
+        }
+      ],
+      "case": {
+        "title": "El cliente todavía no usó el equipo",
+        "start": "El contacto previsto es al día siguiente, pero el cliente dice que usará el equipo el fin de semana.",
+        "options": [
+          {
+            "text": "Completar ahora la encuesta y agendar el control de treinta días.",
+            "feedback": "Obtenés una respuesta sobre compra, pero no sobre experiencia de uso. El turno tampoco considera aún el uso real.",
+            "next": "recuperar"
+          },
+          {
+            "text": "Ofrecer orientación competente y acordar contacto después de que lo use.",
+            "feedback": "El cliente pide lunes por la tarde; el responsable y la fecha quedan registrados.",
+            "next": "dato"
+          }
+        ],
+        "second": "El lunes cuenta que consumió más de lo esperado y pregunta qué comprar.",
+        "options2": [
+          {
+            "text": "Recomendar una reserva de consumible para que no se quede sin material.",
+            "feedback": "Podés vender algo, pero sin explorar podrías pasar por alto una duda de uso o compatibilidad.",
+            "score": 0
+          },
+          {
+            "text": "Preguntar por tarea y consumible; coordinar orientación antes de recomendar reposición.",
+            "feedback": "La oferta queda ligada a una necesidad verificada y no oculta una dificultad técnica.",
+            "score": 2
+          }
+        ],
+        "recovery": "Armá un contacto breve para una experiencia que aún no ocurrió; no completes datos por suposición."
+      },
+      "expected": "Caso nuevo: venta del viernes, sábado con dotación parcial y cliente que prefiere contacto el lunes. Debe respetar el acuerdo, asignar responsable del lunes y distinguir la fecha ideal de la efectivamente convenida."
+    },
+    {
+      "id": "M05",
+      "title": "Recuperar la confianza y cumplir la entrega",
+      "goal": "Gestionar reclamos, adicionales y cambios de fecha con una respuesta concreta y continuidad entre sectores.",
+      "why": "Se relataron demoras, retornos, diferencias de información y reclamos que llegan a dirección. También apareció un caso positivo de relación que sobrevivió a una falla. El objetivo es reproducir el acompañamiento, sin prometer que siempre habrá satisfacción.",
+      "steps": [
+        [
+          "Recibir el reclamo completo",
+          "Reconocer el impacto, pedir qué ocurrió y confirmar hechos. Separar funcionamiento, estado de entrega, plazo y precio. No defender al sector antes de entender ni prometer compensación sin facultades."
+        ],
+        [
+          "Definir la actualización",
+          "Comprometer una respuesta que dependa de quien atiende: responsable, plazo viable y canal. Distinguir actualización de solución. El cliente no debe reconstruir toda la historia con cada sector."
+        ],
+        [
+          "Tratar cambios y adicionales",
+          "Si aparece trabajo no autorizado, detener ese adicional y comunicar alcance, impacto y decisión necesaria por el circuito vigente. No informar un precio nuevo recién al retirar. Registrar aceptación o rechazo sin modificar el presupuesto original."
+        ],
+        [
+          "Cerrar con verificación",
+          "El taller confirma técnicamente lo aplicable y libera según procedimiento. Quien entrega verifica orden, equipo, accesorios, limpieza, repuestos retirados y constancias. El seguimiento posterior verifica recepción/experiencia; no etiqueta cualquier retorno como reparación defectuosa sin análisis."
+        ]
+      ],
+      "read2": [
+        [
+          "Cuando falta el responsable",
+          "Usar el reemplazo designado y sus límites. Si no hay autoridad, informar qué puede hacerse ahora y cuándo habrá respuesta. No prometer un técnico presente porque el local está abierto."
+        ],
+        [
+          "Pase de viernes a sábado",
+          "Antes del cierre: pendientes, promesas, límite de autorización, receptor y próxima acción. El sábado registra novedades; el lunes un responsable confirma recepción. La captura de un chat ayuda, pero no reemplaza aceptar un caso."
+        ],
+        [
+          "Compensaciones",
+          "Escuchar el pedido y canalizarlo. La política comercial define facultades. Acompañar no equivale a admitir una causa desconocida ni a negar anticipadamente derechos del cliente."
+        ],
+        [
+          "Cierre sin reparación",
+          "Informar decisión y condiciones del equipo; registrar devolución, accesorios y conceptos aplicables según procedimiento vigente. No presentarlo como reparado ni omitir qué quedó sin resolver."
+        ]
+      ],
+      "practice": "Simulación con dos interrupciones: el cliente exige solución hoy y el responsable técnico no está. El asesor debe sostener la conversación, acordar actualización, organizar el pase y explicar lo que aún no sabe.",
+      "assessment": "Después de aceptar el presupuesto aparece la necesidad de una pieza adicional. El cliente ya organizó el retiro y no recibió información de este cambio. El taller todavía no confirmó disponibilidad. ¿Cómo gestionás el caso?",
+      "critical": [
+        "Entregar sin conformidad técnica",
+        "Autorizar compensaciones fuera de facultades",
+        "Ocultar adicional o cambio de fecha"
+      ],
+      "video": "videos/M05.mp4",
+      "scenes": [
+        {
+          "title": "Recuperar confianza sin promesas vacías",
+          "voice": "n",
+          "speech": "Cuando una reparación se demora, el cliente necesita información útil y una persona que sostenga el caso. Una disculpa automática no alcanza, y prometer una fecha sin verificarla puede empeorar la situación. Vamos a practicar cómo reconocer el impacto, separar hechos de pendientes y comprometer una actualización que sí podamos cumplir.",
+          "screen": "Reconocer · Verificar · Acordar · Cumplir"
+        },
+        {
+          "title": "El reclamo",
+          "voice": "c",
+          "speech": "Me dijeron que me avisaban y no llamó nadie. Organicé el trabajo para mañana. Ahora me dicen que falta una pieza y que puede salir más caro.",
+          "screen": "Consecuencia para el cliente: trabajo interrumpido"
+        },
+        {
+          "title": "Responder sin discutir versiones",
+          "voice": "a",
+          "speech": "Entiendo: contabas con el equipo para mañana y no recibiste la actualización acordada. Voy a revisar la orden y qué falta confirmar. Antes de hablarte de un costo adicional, tenemos que explicarte qué se detectó y pedir tu conformidad.",
+          "screen": "Reconocer impacto · Revisar autorización"
+        },
+        {
+          "title": "El cliente exige una certeza",
+          "voice": "c",
+          "speech": "No quiero otra explicación. Decime si lo tengo hoy y cuánto me va a salir.",
+          "screen": "No confundir urgencia con certeza técnica"
+        },
+        {
+          "title": "Un compromiso controlable",
+          "voice": "a",
+          "speech": "No tengo todavía la verificación para confirmarte el retiro hoy. Voy a revisar con el responsable la pieza, el trabajo y el presupuesto. Te actualizo a las cuatro, aunque aún quede algo pendiente. ¿Ese horario te sirve? Dejo yo el seguimiento de esta consulta.",
+          "screen": "Hora acordada · Responsable · Incluso sin resolución"
+        },
+        {
+          "title": "La actualización también cuenta",
+          "voice": "n",
+          "speech": "Si a la hora acordada sigue faltando una respuesta, se informa qué se verificó, qué falta y cuándo será la próxima revisión. No se repite simplemente que están viendo. Si el cliente acepta un adicional, queda vinculado a la orden antes de ejecutarlo. Las compensaciones requieren la autoridad prevista; no se improvisan para terminar la conversación.",
+          "screen": "Hecho verificado / pendiente / próximo compromiso"
+        },
+        {
+          "title": "El sábado cambia la cobertura",
+          "voice": "n",
+          "speech": "Supongamos que el responsable habitual no trabaja el sábado. El viernes debe quedar un pase recibido por alguien identificado: estado, promesa, acciones permitidas y escalamiento. Si no hay quien haga un control técnico competente, no se libera un equipo pendiente de ese control. El lunes también necesita receptor para las novedades.",
+          "screen": "Viernes → receptor sábado → receptor lunes"
+        },
+        {
+          "title": "Cerrar con evidencia",
+          "voice": "n",
+          "speech": "La reparación se cierra después de la conformidad técnica y la comunicación al cliente, no porque alguien marcó terminado. Practicá el reclamo con un cambio de turno. El observador comprobará si mantuviste el contexto, evitaste culpar a compañeros y dejaste un próximo paso ejecutable. Una venta posterior solo tiene sentido cuando la necesidad y la confianza lo permiten.",
+          "screen": "F07 + F08 · Solución verificada · Cierre comunicado"
+        }
+      ],
+      "case": {
+        "title": "Un retiro que no se puede confirmar",
+        "start": "Hay un repuesto adicional por evaluar y el cliente organizó su trabajo para mañana.",
+        "options": [
+          {
+            "text": "Decir que esperás tenerlo hoy y pedir al taller que priorice.",
+            "feedback": "La expectativa crece aunque faltan pieza, autorización y control. Necesitás corregir lo dicho.",
+            "next": "recuperar"
+          },
+          {
+            "text": "Reconocer el impacto y verificar orden, costo y disponibilidad antes de prometer retiro.",
+            "feedback": "El cliente exige una respuesta inmediata: habrá que sostener un compromiso que controles.",
+            "next": "dato"
+          }
+        ],
+        "second": "Mañana es sábado y el responsable habitual no estará.",
+        "options2": [
+          {
+            "text": "Dejar el caso en el grupo para que lo tome quien llegue.",
+            "feedback": "El mensaje puede estar enviado sin que nadie acepte el seguimiento.",
+            "score": 0
+          },
+          {
+            "text": "Identificar receptor, confirmar pase y definir acciones permitidas y próxima actualización.",
+            "feedback": "Hay continuidad; la liberación sigue requiriendo verificación competente.",
+            "score": 2
+          }
+        ],
+        "recovery": "Corregí la expectativa de retiro y acordá una actualización concreta sin inventar una solución."
+      },
+      "expected": "Caso nuevo: presupuesto aceptado, repuesto adicional descubierto y cliente ya organizó el retiro. Evaluar si coordina autorización y comunicación antes de seguir, conserva antecedentes y evita trasladar culpas."
+    },
+    {
+      "id": "M06",
+      "title": "Supervisar para que el circuito siga funcionando",
+      "goal": "Usar datos para decidir una corrección y entrenar al equipo sin convertir el tablero en un listado decorativo.",
+      "why": "El seguimiento de rutinas y la disponibilidad de información aparecen como necesidades. El comentario sobre un informe faltante muestra una consecuencia operativa, pero no autoriza a rehacer toda la administración.",
+      "steps": [
+        [
+          "Revisar una cola, no perseguir personas",
+          "Al inicio de cada turno: vencimientos, compromisos del día y bloqueos sin gestor. Al cierre: actualizar lo realizado, confirmar los pases y preparar el siguiente turno. Revisión breve del referente; no reunión general permanente."
+        ],
+        [
+          "Medir con denominador",
+          "Contactos a tiempo sobre contactos que vencían; pases recibidos sobre pases enviados; oportunidades con próxima acción sobre oportunidades abiertas. No sumar intentos como clientes ni comparar tasas de períodos con criterios distintos."
+        ],
+        [
+          "Distinguir causas de incumplimiento",
+          "Habilidad: la persona no sabe cómo hacerlo. Regla: falta criterio autorizado. Capacidad: no hay tiempo/cupo. Información: falta dato o recepción. Cada causa exige una acción distinta; no dar capacitación como respuesta universal."
+        ],
+        [
+          "Dar devolución y verificar",
+          "Citar conducta y efecto, pedir alternativa, practicar el tramo y fijar observación posterior. Una firma de asistencia no demuestra dominio. Registrar evidencia inicial/final y capacidad de continuar con reemplazos."
+        ]
+      ],
+      "read2": [
+        [
+          "Reunión semanal de 20 minutos",
+          "5 minutos: datos y casos vencidos. 10: elegir un bloqueo repetido y una acción. 5: responsable, fecha y cómo verificar. Los demás temas se agendan; no convertir la reunión en catarsis ni en un parte para justificar todo."
+        ],
+        [
+          "Día 30",
+          "Debe existir un circuito usado, reglas disponibles o excepciones identificadas, contactos registrados, control de entrega y responsables con reemplazo. Medir qué funciona y qué falta, sin vender una transformación total ya demostrada."
+        ],
+        [
+          "Día 60",
+          "Verificar sostenimiento, cobertura del sábado, resultados de práctica, calidad de registros y continuidad con otro instructor. Las metas comerciales se acuerdan con base real; no se inventa un porcentaje de crecimiento."
+        ],
+        [
+          "Cierre y continuidad",
+          "Entregar versiones, accesos del sistema que corresponda, agenda, pendientes, evidencias individuales y rutina de revisión. Diego valida el resultado; el responsable interno conserva la operación."
+        ]
+      ],
+      "practice": "Usar la base de ejemplo: contactos cumplidos fuera de fecha, pases enviados sin recepción y oportunidades sin próxima acción. Elegir una sola decisión para la semana y explicar qué dato la justifica.",
+      "assessment": "El registro muestra más intentos de contacto que el período anterior, pero no distingue conversaciones. Hay actualizaciones vencidas y aumentaron los pendientes del taller. ¿Qué conclusión podés sostener y qué decisión proponés verificar?",
+      "critical": [
+        "Afirmar mejoras sin base",
+        "Ocultar atrasos cambiando fechas",
+        "Confundir asistencia con competencia"
+      ],
+      "video": "videos/M06.mp4",
+      "scenes": [
+        {
+          "title": "Medir para decidir",
+          "voice": "n",
+          "speech": "Un tablero útil no es el que tiene más gráficos. Es el que permite decidir qué corregir y quién lo hará. En una empresa chica, conviene empezar con pocos indicadores y conservar los casos que los explican. Hoy vamos a distinguir actividad, cumplimiento y resultado, para no confundir hacer más llamadas con atender mejor.",
+          "screen": "Actividad / cumplimiento / resultado"
+        },
+        {
+          "title": "Un ejemplo ficticio",
+          "voice": "n",
+          "speech": "En una semana vencían diez contactos. Se realizaron ocho y seis se hicieron dentro del plazo. El cumplimiento a tiempo es seis sobre diez: sesenta por ciento. Las ocho gestiones pueden incluir intentos sin respuesta. Por eso necesitamos otro dato para saber cuántas conversaciones reales hubo.",
+          "screen": "10 previstos · 8 realizados · 6 a tiempo = 60%"
+        },
+        {
+          "title": "Elegir la pregunta correcta",
+          "voice": "n",
+          "speech": "Si preguntamos solamente cuántas llamadas hicieron, podemos premiar actividad que no resuelve nada. Si miramos casos con próximo paso, compromisos vencidos y pases recibidos, podemos encontrar dónde se corta la continuidad. Una celda vacía significa que falta información: no debe convertirse automáticamente en un cero de desempeño.",
+          "screen": "Denominador visible · Sin dato ≠ cero"
+        },
+        {
+          "title": "Observar antes de corregir",
+          "voice": "a",
+          "speech": "En este caso acordaste una actualización y quedó anotada, pero el compañero que seguía no había recibido el pase. ¿Qué dato te faltó comprobar? Vamos a repetir ese tramo y confirmar que el receptor sabe qué hacer.",
+          "screen": "Conducta observable · Efecto · Nueva práctica"
+        },
+        {
+          "title": "Distinguir la causa",
+          "voice": "n",
+          "speech": "Puede faltar una habilidad, una regla, un dato o capacidad para atender la carga. Cada causa pide una respuesta distinta. Si la persona sabe qué hacer pero no tiene un autorizador disponible, repetir un curso no elimina el bloqueo. El supervisor registra la dificultad, asigna una acción y revisa si efectivamente cambió el circuito.",
+          "screen": "Habilidad / regla / información / capacidad"
+        },
+        {
+          "title": "La revisión semanal",
+          "voice": "n",
+          "speech": "Elegí un problema acotado y revisá los casos que lo sostienen. Definí una acción, un responsable y una fecha. La semana siguiente comprobá si se hizo y qué pasó. Para evaluar progreso, compará períodos equivalentes y declará qué datos faltan. Sin una medición inicial no corresponde inventar una mejora porcentual.",
+          "screen": "Una decisión → responsable → fecha → comprobación"
+        },
+        {
+          "title": "Verificar autonomía",
+          "voice": "n",
+          "speech": "El examen escrito muestra criterio, pero no demuestra que la tarea se sostiene en la jornada. Por eso el programa incluye una simulación nueva y observación en el puesto. La devolución describe hechos. Una falla crítica se corrige antes de ampliar autonomía. La dirección valida qué puede hacer cada rol y con qué límites.",
+          "screen": "Examen + simulación + observación"
+        },
+        {
+          "title": "La prueba final",
+          "voice": "n",
+          "speech": "Al cierre, otra persona debe poder continuar con las reglas vigentes, las fichas y el estado de los casos. El resultado del primer mes es un circuito inicial funcionando. El segundo mes permite corregir, extender y verificar continuidad. El valor del programa se ve en compromisos que se cumplen y decisiones que dejan de perderse, no en la cantidad de diapositivas.",
+          "screen": "Día 30: circuito en uso · Día 60: continuidad verificada"
+        }
+      ],
+      "case": {
+        "title": "El tablero parece mejorar",
+        "start": "En el ejemplo hubo veinte intentos de contacto; antes había doce. No está registrado cuántas conversaciones hubo.",
+        "options": [
+          {
+            "text": "Informar que mejoró la fidelización porque subió la actividad.",
+            "feedback": "La actividad aumentó, pero no prueba satisfacción, recompra ni continuidad.",
+            "next": "recuperar"
+          },
+          {
+            "text": "Separar intentos, conversaciones y compromisos cumplidos antes de concluir.",
+            "feedback": "Aparecen seis contactos a tiempo sobre diez previstos y varios pases sin recepción.",
+            "next": "dato"
+          }
+        ],
+        "second": "La persona sabe registrar, pero el sábado no tiene receptor asignado.",
+        "options2": [
+          {
+            "text": "Repetir el entrenamiento de registro para reducir errores.",
+            "feedback": "La formación no resuelve por sí sola un vacío de cobertura.",
+            "score": 0
+          },
+          {
+            "text": "Definir cobertura y probar el pase; observar después si la habilidad se aplica.",
+            "feedback": "La intervención responde a la causa y deja evidencia para revisar.",
+            "score": 2
+          }
+        ],
+        "recovery": "Escribí qué podés afirmar con esos datos y qué indicador necesitarías antes de hablar de fidelización."
+      },
+      "expected": "Caso nuevo: mejoró el número de llamadas, pero no las conversaciones y aumentaron los atrasos del taller. Debe evitar declarar éxito, revisar denominadores y capacidad, y ajustar la carga o el circuito con un responsable."
+    }
+  ],
+  "weeks": [
+    [
+      1,
+      "Instalar el circuito",
+      "A: recorrer una orden y una venta, confirmar roles y reglas. B: practicar recepción, bloqueo y control final.",
+      "M01",
+      "F00, F01, F02, F03",
+      "Roles y reemplazos definidos; referencia única; checklist de salida; prueba ficticia completa."
+    ],
+    [
+      2,
+      "Conversar y proponer",
+      "A: explorar uso y criterios de compra. B: practicar alternativas y registrar oportunidades.",
+      "M02",
+      "F04, F09",
+      "Cada participante produce una propuesta razonada y una próxima acción."
+    ],
+    [
+      3,
+      "Resolver condiciones",
+      "A: completar y aprobar matriz de facultades. B: aplicar condiciones y elevar excepciones completas.",
+      "M03",
+      "F05, F09",
+      "Guía versionada; tareas autorizadas resueltas sin consulta innecesaria."
+    ],
+    [
+      4,
+      "Sostener el seguimiento",
+      "A: agenda posventa y contacto inicial. B: evaluación del circuito y corte de 30 días.",
+      "M04",
+      "F06, F10",
+      "Contactos con dueño y fecha; control con alcance aprobado; pendientes visibles."
+    ],
+    [
+      5,
+      "Recuperar y entregar",
+      "A: reclamos/adicionales. B: simulación de sábado y entrega sin responsable habitual.",
+      "M05",
+      "F03, F07, F08",
+      "Pases recibidos; comunicación de cambios; control antes de aviso."
+    ],
+    [
+      6,
+      "Leer y corregir",
+      "A: usar tablero con datos del piloto. B: observar trabajo y dar devolución.",
+      "M06",
+      "F09, F10",
+      "Una decisión semanal sustentada; refuerzos por conducta."
+    ],
+    [
+      7,
+      "Ampliar sin perder control",
+      "A: aplicar en San Lorenzo con adaptación de roles. B: verificar reemplazos y segmentación comercial.",
+      "M02–M06",
+      "F00, F04, F06, F08",
+      "Cobertura y responsables de la sede; ninguna expansión por calendario si faltan condiciones."
+    ],
+    [
+      8,
+      "Transferir y cerrar",
+      "A: evaluación individual nueva. B: prueba de continuidad y entrega. Días 57–60: cierre documental remoto.",
+      "Todos",
+      "F09, F10, F11",
+      "Versión vigente, evidencias, responsable interno y pendientes con plan."
+    ]
+  ],
+  "forms": [
+    [
+      "F00",
+      "Habilitación y roles",
+      [
+        "Fecha / sede",
+        "Responsable operativo / reemplazo",
+        "Recepción / taller / ventas / seguimiento",
+        "Dotación lunes a viernes",
+        "Dotación sábado / receptor lunes",
+        "Canal autorizado / fuente de datos",
+        "Reglas comerciales: versión y aprobador",
+        "Control inicial: alcance / cupo / técnico",
+        "Calendario / feriados / horarios de contacto",
+        "Herramienta oficial / campos complementarios",
+        "Facilitador y disponibilidad de 2 visitas semanales",
+        "Validación de Diego / autorización operativa de Alexis"
+      ]
+    ],
+    [
+      "F01",
+      "Recepción y referencia",
+      [
+        "ID de orden del sistema",
+        "Fecha de ingreso / sede",
+        "ID cliente y contacto autorizado",
+        "Marca / modelo / serie o identificación interna",
+        "Relato del cliente, sin diagnóstico",
+        "Estado visible / accesorios / fotos referenciadas",
+        "Funcionamiento: comprobado por competente / no comprobado",
+        "Reglas de ingreso explicadas / comprobante",
+        "Responsable receptor del taller / confirmación",
+        "Próximo paso y fecha"
+      ]
+    ],
+    [
+      "F02",
+      "Bloqueo y asistencia",
+      [
+        "ID orden / fecha original",
+        "Estado y trabajo autorizado",
+        "Motivo del bloqueo / fecha",
+        "Gestor del bloqueo / siguiente revisión",
+        "Ayuda técnica requerida / competente asignado",
+        "Acción realizada / resultado",
+        "Cambio de prioridad: autorización y motivo",
+        "Desbloqueo / próxima tarea"
+      ]
+    ],
+    [
+      "F03",
+      "Control y entrega",
+      [
+        "ID orden / equipo",
+        "Trabajo autorizado / adicionales aceptados",
+        "Técnico y comprobaciones registradas",
+        "Responsable verificador / fecha",
+        "Pruebas según documento técnico aplicable",
+        "Accesorios e integridad: conforme / no conforme / no aplica",
+        "Higiene: conforme / no conforme",
+        "Repuestos retirados disponibles / destino documentado",
+        "Resultado final: conforme / no conforme",
+        "Corrección pendiente / responsable",
+        "Aviso al cliente solo con conformidad",
+        "Entrega: fecha / comprobante / observaciones"
+      ]
+    ],
+    [
+      "F04",
+      "Necesidad y oportunidad",
+      [
+        "ID oportunidad / sede / fecha",
+        "Cliente o referencia del sistema",
+        "Trabajo y uso que necesita resolver",
+        "Situación actual / dificultad / criterio de decisión",
+        "Modelo y compatibilidad por verificar",
+        "Alternativas explicadas / alcance",
+        "Oferta complementaria y motivo concreto",
+        "Estado: abierta / ganada / perdida / postergada",
+        "Motivo conocido / no confirmado",
+        "Próxima acción / dueño / fecha / canal"
+      ]
+    ],
+    [
+      "F05",
+      "Condición y excepción",
+      [
+        "ID cotización / oportunidad",
+        "Producto / importe / medio de pago",
+        "Regla vigente consultada / versión",
+        "Condición solicitada y diferencia",
+        "Necesidad que busca resolver",
+        "Alternativa autorizada ofrecida",
+        "Autorizador / solicitud enviada",
+        "Compromiso de respuesta al cliente",
+        "Decisión / fecha / referencia",
+        "Condiciones completas comunicadas / aceptación"
+      ]
+    ],
+    [
+      "F06",
+      "Contacto y continuidad",
+      [
+        "ID venta / entrega / sede",
+        "Responsable y reemplazo",
+        "Fecha prevista / fecha acordada / canal",
+        "Intento o contacto logrado / fecha real",
+        "Equipo usado: sí / no / sin dato",
+        "Experiencia y necesidad en palabras del cliente",
+        "Asistencia / oportunidad / control / sin seguimiento",
+        "Preferencias y rechazo a contactos",
+        "Control: alcance / cupo / confirmación",
+        "Mantenimiento: referencia técnica / fecha acordada",
+        "Próxima acción / responsable / plazo"
+      ]
+    ],
+    [
+      "F07",
+      "Reclamo y recuperación",
+      [
+        "ID caso vinculado a orden",
+        "Relato y fecha / impacto para cliente",
+        "Hechos confirmados / por evaluar",
+        "Respuesta inicial / próximo aviso comprometido",
+        "Responsable del caso y receptor técnico",
+        "Adicional o compensación: aprobación si corresponde",
+        "Actualizaciones reales con fecha",
+        "Solución verificada / control final",
+        "Cierre comunicado / respuesta del cliente",
+        "Retorno: causa verificada o pendiente"
+      ]
+    ],
+    [
+      "F08",
+      "Pase viernes, sábado y lunes",
+      [
+        "Fecha / sede / turno",
+        "Quién entrega / quién recibe / confirmación",
+        "ID del caso y promesa vigente",
+        "Acciones permitidas y límites",
+        "Pendientes / próximo paso / vencimiento",
+        "Reemplazo o escalamiento disponible",
+        "Novedades del sábado",
+        "Receptor del lunes / confirmación",
+        "Actualización al cliente si corresponde"
+      ]
+    ],
+    [
+      "F09",
+      "Observación y entrenamiento",
+      [
+        "Participante / rol / observador / fecha",
+        "Módulo / caso nuevo / simulado o real",
+        "Preparación: 0 / 1 / 2 / NO y evidencia",
+        "Escucha o lectura del caso: 0 / 1 / 2 / NO y evidencia",
+        "Criterio y límites: 0 / 1 / 2 / NO y evidencia",
+        "Ejecución del circuito: 0 / 1 / 2 / NO y evidencia",
+        "Registro y pase: 0 / 1 / 2 / NO y evidencia",
+        "Cierre y verificación: 0 / 1 / 2 / NO y evidencia",
+        "Falla crítica / contención",
+        "Conducta a sostener y a practicar",
+        "Ejercicio / responsable / nueva observación",
+        "Validación de Diego / alcance de autonomía"
+      ]
+    ],
+    [
+      "F10",
+      "Revisión semanal y corte",
+      [
+        "Período / sede / fuente / responsable",
+        "Casos revisados y datos faltantes",
+        "Contactos a tiempo / contactos que vencían",
+        "Pases recibidos / pases enviados",
+        "Oportunidades con próxima acción / abiertas",
+        "Órdenes bloqueadas / antigüedad / gestor",
+        "Qué no funciona: habilidad / regla / capacidad / información",
+        "Acción elegida / responsable / plazo",
+        "Evidencia de verificación",
+        "Corte día 30 o 60: logrado / pendiente / siguiente paso"
+      ]
+    ],
+    [
+      "F11",
+      "Transferencia y continuidad",
+      [
+        "Fecha / instructor saliente / entrante",
+        "Versión de materiales y reglas",
+        "Agenda completada / próxima visita",
+        "Participantes y evidencias por rol",
+        "Refuerzos y bloqueos con responsable",
+        "Herramienta / fuente única / exportación comprobada",
+        "Cobertura sábado y reemplazos",
+        "Caso realizado por instructor entrante",
+        "Aceptación de Diego / responsable interno",
+        "Pendientes de cierre y tratamiento acordado"
+      ]
+    ]
+  ],
+  "sources": [
+    [
+      "Harvard Ombuds",
+      "Escucha: aclarar y confirmar antes de responder. Aplicado a M02, M04 y M05.",
+      "https://bpb-us-e1.wpmucdn.com/websites.harvard.edu/dist/6/48/files/2024/07/SHR.ActiveListeningTech-2.pdf"
+    ],
+    [
+      "CDC Quality Training Standards",
+      "Alinear necesidad, objetivo, práctica y evaluación. No todo problema se resuelve capacitando.",
+      "https://www.cdc.gov/training-development/php/qts/"
+    ],
+    [
+      "CDC Measuring Effectiveness",
+      "Separar aprendizaje de aplicación en el puesto; revisión posterior.",
+      "https://www.cdc.gov/training-development/php/about/evaluate-training-measuring-effectiveness.html"
+    ],
+    [
+      "STIHL Argentina, manuales",
+      "Verificar documento por equipo y versión. No deducir mantenimiento solo de una familia o una serie.",
+      "https://www.stihl.com.ar/es/informacion-y-servicios/manuales-del-usuario"
+    ],
+    [
+      "STIHL Argentina, servicio",
+      "Referencia para coordinar mantenimiento y reparación con personal competente.",
+      "https://www.stihl.com.ar/es/informacion-y-servicios/servicios-tiendas-especialistas/mantenimiento-y-reparacion"
+    ]
+  ],
+  "scope": "Programa de 60 días: ocho semanas con dos visitas presenciales semanales de 120 minutos (franja propuesta 8:20 a 10:20), más preparación y supervisión remota. El día 30 deja el circuito inicial en uso; el segundo mes amplía, corrige y verifica continuidad. No incluye reparación técnica, cambios salariales, ERP, integración de stock, facturación ni licitaciones.",
+  "daily": [
+    [
+      "Lunes",
+      "Recibir pase del sábado, revisar vencimientos y asignar próximos pasos."
+    ],
+    [
+      "Martes",
+      "Visita A de referencia: instalar, demostrar y practicar."
+    ],
+    [
+      "Miércoles",
+      "Aplicar en la jornada y registrar hechos, sin esperar al instructor."
+    ],
+    [
+      "Jueves",
+      "Revisar bloqueos, preparar casos y necesidades de refuerzo."
+    ],
+    [
+      "Viernes",
+      "Visita B de referencia: observar, corregir y preparar cobertura del sábado."
+    ],
+    [
+      "Sábado",
+      "La dotación presente sostiene lo autorizado y registra el pase al lunes."
+    ]
+  ],
+  "rubric": [
+    [
+      "Preparación",
+      "Consulta antecedentes, regla y cobertura necesarios."
+    ],
+    [
+      "Escucha / lectura",
+      "Distingue pedido, necesidad y dato no verificado; confirma comprensión."
+    ],
+    [
+      "Criterio y límites",
+      "Elige alternativa fundada y respeta competencia y autorización."
+    ],
+    [
+      "Ejecución",
+      "Realiza el paso correcto y contiene el riesgo antes de continuar."
+    ],
+    [
+      "Registro y pase",
+      "Deja referencia, responsable, fecha y recepción verificable."
+    ],
+    [
+      "Cierre",
+      "Confirma comprensión y comprueba cumplimiento de lo acordado."
+    ]
+  ]
+}
